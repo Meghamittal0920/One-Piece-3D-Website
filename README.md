@@ -5,12 +5,21 @@ Prismic CMS has been removed — all copy is hardcoded, so it runs standalone.
 
 ## Run it
 
+For a fresh setup:
+
 ```
 npm install
-npm run dev
+npm run build
+npm run start
 ```
 
 Open http://localhost:3000
+
+If you want the development server instead, use:
+
+```
+npm run dev
+```
 
 ## Where things live
 
